@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APPTEXT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-color">
+<div class="header">
+    <div>Character Counter</div>
+    <div class="dark-mode"><button id="btn-color">SwitchMode</button></div>
+</div>
+<main>
+    <!-- title -->
+    <h1>Analyse your text in real-time</h1>
+    <textarea class="text-input" placeholder="Start typing your text...."></textarea>
+    <div class="counters-chekbox">
+        <!-- checkbox btns-->
+         <!-- span for style css -->
+                <div>
+                    <input type="checkbox" id="exclude-spaces" >
+                    <span class="check"></span>
+                    <label>Exclude Spaces</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="set-limit">
+                    <span class="check"></span>
+                    <label>Set Character Limit</label>
+                    <input type="text" id="limit" class="limit" placeholder="Limit">
+                </div>
+                <p>Approx. reading time:1minute</p>
+    </div>
+    <!-- characters-words-sentence counter -->
+    <div class="counts-list">
+        <!-- 1-character counter -->
+                <div class="characters">
+                    <span class="characters-counter">0</span>
+                    <span>Total Characters</span>
+                    
+                </div>
+                <!-- 2-word counter -->
+                <div class="words">
+                    <span class="words-counter">0</span>
+                    <span>Word Count</span>
+                    
+                </div>
+                <!-- 3-sentence counter -->
+                <div class="sentences">
+                    <span class="sentences-counter">0</span>
+                    <span>sentence counter</span>
+                </div>
+    </div> 
+    <!-- msg to enter the text  -->
+    <div class="letter-density">
+        <h1 class="title">Letter Density</h1>
+        <p>No character yet!.Start typing to analyze your text</p>
+    </div> 
+    <!-- letters counter -->
+    <ul class="letters">
+  <li>
+    <span class="character">A</span>
+    <progress value="70" max="100"></progress>
+    <span class="count">25 (70%)</span>
+  </li>
+  <li>
+    <span class="character">B</span>
+    <progress value="40" max="100"></progress>
+    <span class="count">10 (40%)</span>
+  </li>
+</ul>
+     
+</main>
+
+    <script src="./main.js"></script>
+</body>
+</html>
